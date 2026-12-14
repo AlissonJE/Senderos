@@ -1,0 +1,8 @@
+<h2>Mis favoritos</h2>
+<ul>
+  @for (s of guardados(); track s.id) {
+    <li><a [routerLink]="['/senderos', s.id]">{{ s.nombre }}</a></li>
+  } @empty {
+    <li>Aún no guardas ningún sendero.</li>
+  }
+</ul>

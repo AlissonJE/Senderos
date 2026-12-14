@@ -1,0 +1,2 @@
+.pestanas { display: flex; gap: 1rem; margin: 1rem 0; }
+.activa { font-weight: bold; text-decoration: underline; }

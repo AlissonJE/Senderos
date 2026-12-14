@@ -1,0 +1,6 @@
+:host { display: block; max-width: 960px; margin: 0 auto; padding: 1rem; font-family: system-ui, sans-serif; }
+.cabecera { border-bottom: 2px solid #2f6b4f; margin-bottom: 1.5rem; }
+.cabecera h1 { margin: 0; color: #2f6b4f; }
+nav { display: flex; gap: 1rem; padding: .75rem 0; }
+.activo { font-weight: bold; text-decoration: underline; }
+main { min-height: 50vh; }

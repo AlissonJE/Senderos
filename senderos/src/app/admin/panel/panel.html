@@ -1,0 +1,8 @@
+<h2>Panel de guías</h2>
+<p>Hola, {{ sesion.nombre() }}. Hay {{ salidas.total() }} salidas agendadas.</p>
+<ul>
+  @for (s of salidas.lista(); track $index) {
+    <li>{{ s.senderoId }} · {{ s.responsable }} · {{ s.personas }} personas</li>
+  }
+</ul>
+<button type="button" (click)="sesion.cerrar()">Cerrar sesión</button>

@@ -1,0 +1,9 @@
+@let s = sendero();
+<h2>{{ s.nombre }}</h2>
+<nav class="pestanas" aria-label="Secciones del sendero">
+  <a routerLink="resumen" routerLinkActive="activa">Resumen</a>
+  <a routerLink="opiniones" routerLinkActive="activa">Opiniones</a>
+  <a routerLink="planear" routerLinkActive="activa">Planear</a>
+</nav>
+<router-outlet />
+<button type="button" (click)="volver()">Ver senderos parecidos</button>
